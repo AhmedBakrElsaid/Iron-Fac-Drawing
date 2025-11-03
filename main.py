@@ -39,6 +39,27 @@ face_three_start = (0, -220)
 
 turtle.speed(2)
 
+def draw_face(face_details_list,start_point):
+    turtle.penup()
+    turtle.goto(start_point)
+    turtle.pendown()
+    turtle.color("#fab104")
+    turtle.begin_fill()
+
+    for i in range(len(face_details_list[0])):
+        x,y = face_details_list[0][i]
+        turtle.goto(x,y)
+
+    for i in range(len(face_details_list[1])):
+        x,y = face_details_list[1][i]
+        turtle.goto(x,y)
+
+    turtle.end_fill()
+
+
+draw_face(face_one,face_one_start)
+draw_face(face_two,face_two_start)
+draw_face(face_three,face_three_start)
 
 
 
